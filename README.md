@@ -14,6 +14,18 @@ Human Computer Interaction
 
 
 # Runing in Vscode:
-** "C:/Program Files/Python314/python.exe" -m pip install pygame-ce
- & "C:/Program Files/Python314/python.exe" -c "import pygame; print(pygame.version.ver)"
-pygame-ce 2.5.8 (SDL 2.32.10, Python 3.14.3)**
+## Installation and Setup
+
+### 1. Install Python
+Python 3.14 is required.
+
+### 2. Install Pygame CE
+```bash
+python -m pip install pygame-ce```
+
+# Run the Game
+python escape_ai_laboratory.py
+Game Technologies
+- Python 3.14
+- Pygame CE
+- Visual Studio Code
